@@ -1,4 +1,4 @@
-VLA Human Activity Annotation
+Project 01 :VLA Human Activity Annotation
 
 1. Project Overview
    
