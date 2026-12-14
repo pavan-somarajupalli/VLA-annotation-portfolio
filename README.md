@@ -17,7 +17,7 @@ VLA Human Activity Annotation
 
 4. Video Details
 
-   - Video file: VLA1.mp4
+   - Video file: Human-Activity-Annotation.mp4
    - Duration: 42.927 seconds
    - Annotation type: Temporal action segmentation
 
