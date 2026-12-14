@@ -25,3 +25,7 @@ To perform temporal action segmentation and generate accurate natural-language a
 - First-Person-Annotation.mp4
 - annotations.json
 - README.md
+
+## Conclusion
+
+This project demonstrates practical experience in first-person video annotation, temporal action segmentation, and natural-language action captioning.
